@@ -6,6 +6,9 @@ An interactive financial data visualization application built with JavaScript, W
 
 **[🚀 Live Demo](https://riship21.github.io/OptionSurface/)** | **[GitHub Repository](https://github.com/riship21/OptionSurface)**
 
+
+[![JavaScript Tests](https://github.com/riship21/OptionSurface/actions/workflows/ci.yml/badge.svg)](https://github.com/riship21/OptionSurface/actions/workflows/ci.yml)
+
 ![OptionSurface Interactive Dashboard](docs/option-surface-demo.png)
 
 ## Overview
